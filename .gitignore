@@ -1,0 +1,31 @@
+# Dependencies & builds
+node_modules
+dist
+dist-ssr
+*.local
+
+# Env (commit .env.example only)
+.env
+.env.*
+!.env.example
+
+# Test / screenshot output
+*.diff.png
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+coverage/
+
+# Editors & OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.log
+
+# Local notes and reference material (README.md is the only tracked Markdown)
+*.md
+!README.md
+/local/

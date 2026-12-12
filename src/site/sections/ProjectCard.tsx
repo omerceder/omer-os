@@ -1,0 +1,25 @@
+import type { ReactElement } from 'react';
+import type { Project } from '@/content/types';
+import { LinkRow } from '../components/LinkRow';
+import { projectLinks } from './projectLinks';
+
+export interface ProjectCardProps {
+  project: Project;
+}
+
+/** A small project card with a thumbnail. */
+export function ProjectCard({ project }: ProjectCardProps): ReactElement {
+  return (
+    <article className="flex min-w-0 flex-[1_1_260px] gap-12 border-2 border-solid border-site-card-edge bg-white p-12">
+      <div
+        aria-hidden="true"
+        className="h-70 w-110 shrink-0 border-2 border-ridge border-face site-placeholder site-placeholder-small"
+      />
+      <div className="flex min-w-0 flex-col gap-4">
+        <h3 className="m-0 font-serif text-20 leading-[1.2] text-navy">{project.name}</h3>
+        <p className="m-0 text-13 leading-[1.5]">{project.tagline}</p>
+        <LinkRow links={projectLinks(project, 'short')} className="text-13" />
+      </div>
+    </article>
+  );
+}

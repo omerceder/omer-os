@@ -1,0 +1,3 @@
+/* Test-only entry: the app theme plus class scanning of the fixture files. Never shipped. */
+@import '../../../src/theme/theme.css';
+@source './';
