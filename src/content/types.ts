@@ -80,7 +80,8 @@ export interface Project {
   stack: readonly string[];
   /** Missing until Omer adds one; the card then points back at the projects section. */
   demoUrl?: string;
-  sourceUrl: string;
+  /** Left out for a private codebase: the card then has no source link. */
+  sourceUrl?: string;
   /** Shown on the featured card and at the top of the case study; a placeholder until set. */
   screenshot?: Picture;
   caseStudy?: CaseStudy;

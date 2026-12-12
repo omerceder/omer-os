@@ -117,26 +117,17 @@ export const projects: readonly Project[] = [
     },
   },
   {
-    slug: 'project-two',
-    name: '[Project name]',
-    tagline: "[One sentence: what it does and who it's for.]",
-    description: '',
+    slug: 'movehq',
+    name: 'MoveHQ',
+    tagline:
+      "A shared dashboard I built for my family's apartment move, to replace scattered spreadsheets and chats. It has a task board, a Gantt timeline, a budget with installments and receipts, box tracking, checklists, an Israeli mortgage simulator, and Google Drive and Calendar sync, in Hebrew and English. I'm now opening it up to other users.",
+    description:
+      "A shared dashboard I built for my family's apartment move, to replace scattered spreadsheets and chats. I'm now opening it up to other users.",
     role: '',
     result: '',
-    year: '[Year]',
-    stack: ['React', 'TypeScript', '[+ stack]'],
-    sourceUrl: profile.githubUrl,
-  },
-  {
-    slug: 'project-three',
-    name: '[Project name]',
-    tagline: "[One sentence: what it does and who it's for.]",
-    description: '',
-    role: '',
-    result: '',
-    year: '[Year]',
-    stack: ['Node.js', 'TypeScript', '[+ stack]'],
-    sourceUrl: profile.githubUrl,
+    year: '2026',
+    stack: ['Next.js 16', 'TypeScript', 'Tailwind', 'Zustand', 'Supabase', 'Vercel'],
+    demoUrl: 'https://movehq.co.il',
   },
 ];
 

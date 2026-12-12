@@ -45,4 +45,12 @@ describe('projectLinks', () => {
       ['Case study »', '/projects/demo-app'],
     ]);
   });
+
+  it('leaves out the source link for a private codebase', () => {
+    const project: Project = { ...BASE, demoUrl: 'https://demo.example' };
+    delete project.sourceUrl;
+    expect(projectLinks(project, 'short')).toEqual([
+      { label: 'Demo »', href: 'https://demo.example', isExternal: true },
+    ]);
+  });
 });
