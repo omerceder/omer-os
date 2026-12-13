@@ -55,7 +55,6 @@ const EDUCATION: readonly Education[] = [
     institution: 'John Bryce Training Center',
     year: '2016',
   },
-  { degree: 'BA, Social Studies', institution: 'Ben-Gurion University of the Negev', year: '2015' },
 ];
 
 /** The first project is the featured one on the homepage. */
@@ -211,7 +210,7 @@ export const homepage: Homepage = {
   },
   experience: [
     {
-      version: 'v6.0',
+      version: 'v5.0',
       isCurrent: true,
       role: 'Senior Full Stack Developer',
       company: 'Guardio',
@@ -229,7 +228,7 @@ export const homepage: Homepage = {
       ],
     },
     {
-      version: 'v5.0',
+      version: 'v4.0',
       isCurrent: false,
       role: 'Senior Front-End Developer',
       company: 'Truvid',
@@ -246,7 +245,7 @@ export const homepage: Homepage = {
       ],
     },
     {
-      version: 'v4.0',
+      version: 'v3.0',
       isCurrent: false,
       role: 'Full Stack Developer',
       company: 'Lusha',
@@ -263,7 +262,7 @@ export const homepage: Homepage = {
       ],
     },
     {
-      version: 'v3.0',
+      version: 'v2.0',
       isCurrent: false,
       role: 'Full Stack Web Developer and Team Lead',
       company: 'Riskified',
@@ -280,7 +279,7 @@ export const homepage: Homepage = {
       ],
     },
     {
-      version: 'v2.0',
+      version: 'v1.0',
       isCurrent: false,
       role: 'Full Stack Web Developer',
       company: 'Query Solutions',
@@ -292,14 +291,6 @@ export const homepage: Homepage = {
         },
         { kind: 'Improved', text: 'client sites with custom WordPress plugins' },
       ],
-    },
-    {
-      version: 'v1.0',
-      isCurrent: false,
-      role: 'Full Stack Developer',
-      company: 'Treepodia',
-      period: '2016 – 2017',
-      changes: [{ kind: 'Added', text: 'website development and customer code integrations' }],
     },
   ],
   education: EDUCATION,
@@ -462,12 +453,6 @@ export const resume: Resume = {
       period: '2016 – 2017',
       impact:
         'Built client WordPress sites from scratch, including WooCommerce stores, and custom plugins, in PHP, SQL, Node.js and JavaScript.',
-    },
-    {
-      role: 'Full Stack Developer',
-      company: 'Treepodia',
-      period: '2016 – 2017',
-      impact: 'Website development and customer code integrations.',
     },
   ],
   projects: [
