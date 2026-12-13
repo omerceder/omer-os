@@ -127,6 +127,10 @@ export const projects: readonly Project[] = [
     year: '2026',
     stack: ['Next.js 16', 'TypeScript', 'Tailwind', 'Zustand', 'Supabase', 'Vercel'],
     demoUrl: 'https://movehq.co.il',
+    screenshot: {
+      src: '/images/movehq-dashboard.webp',
+      alt: 'The MoveHQ dashboard in Hebrew: days until the move, packed boxes, budget left and this week’s tasks.',
+    },
   },
 ];
 

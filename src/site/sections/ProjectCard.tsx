@@ -10,7 +10,7 @@ export interface ProjectCardProps {
   project: Project;
 }
 
-/** A small project card with a thumbnail. */
+/** A small project card with a thumbnail: the project's screenshot, or a grey checkerboard. */
 export function ProjectCard({ project }: ProjectCardProps): ReactElement {
   const { isCompact } = useSite();
   return (
@@ -21,10 +21,22 @@ export function ProjectCard({ project }: ProjectCardProps): ReactElement {
         isCompact && 'flex-col',
       )}
     >
-      <div
-        aria-hidden="true"
-        className="h-70 w-110 shrink-0 border-2 border-ridge border-face site-placeholder site-placeholder-small"
-      />
+      {project.screenshot ? (
+        <img
+          src={project.screenshot.src}
+          alt={project.screenshot.alt}
+          width={110}
+          height={70}
+          loading="lazy"
+          decoding="async"
+          className="box-border block h-70 w-110 shrink-0 border-2 border-ridge border-face object-cover"
+        />
+      ) : (
+        <div
+          aria-hidden="true"
+          className="h-70 w-110 shrink-0 border-2 border-ridge border-face site-placeholder site-placeholder-small"
+        />
+      )}
       <div className="flex min-w-0 flex-col gap-4">
         <h3 className="m-0 font-serif text-20 leading-[1.2] text-navy">{project.name}</h3>
         <p className="m-0 text-13 leading-[1.5]">{project.tagline}</p>
