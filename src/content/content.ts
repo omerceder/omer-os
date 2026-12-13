@@ -51,9 +51,9 @@ export const SITE_TITLE = `${osName} — ${profile.name}, ${profile.jobTitle}`;
 /** Shared by the homepage's Experience section and the résumé. */
 const EDUCATION: readonly Education[] = [
   {
-    degree: 'Full Stack Web Developers course',
+    degree: 'Full Stack Web Developer course',
     institution: 'John Bryce Training Center',
-    year: '2017',
+    year: '2016',
   },
   { degree: 'BA, Social Studies', institution: 'Ben-Gurion University of the Negev', year: '2015' },
 ];
@@ -143,7 +143,7 @@ export const homepage: Homepage = {
   title: "Omer's Homepage!",
   tagline: 'Senior Full Stack Developer · front-end oriented · TypeScript + React',
   underConstruction: 'UNDER CONSTRUCTION',
-  lastUpdated: '12/12/2026',
+  lastUpdated: '12/13/2026',
   navigateHeading: '~ Navigate ~',
   resumeNavLabel: 'My resume',
   status: 'STATUS: AVAILABLE FOR HIRE',
@@ -166,7 +166,7 @@ export const homepage: Homepage = {
     greetingRest: ', a full stack developer who leans front-end.',
     paragraphs: [
       "Most days you'll find me in TypeScript and React, turning designs into fast, accessible interfaces and wiring them up to clean, typed APIs.",
-      "I've spent 10+ years turning product ideas into live web apps, most recently on growth teams at Guardio, Lusha and Riskified. I own features end to end, from the UI to Node.js and Python services on AWS and GCP, and I use Claude skills and MCP tooling to ship faster.",
+      "I've spent 10+ years turning product ideas into live web apps, most recently on growth teams at Guardio, Lusha and Riskified. I own features end to end, from the UI to Node.js and Python services on AWS and GCP, I've led a small team at Riskified, and I use custom Claude Code skills, MCP integrations and multi-agent workflows to ship faster.",
     ],
     facts: [
       { label: 'Based in:', value: 'Tel Aviv, Israel' },
@@ -200,10 +200,13 @@ export const homepage: Homepage = {
     comfortable: [
       'Python',
       'PHP & WordPress',
+      'SQL, Postgres & Supabase',
+      'React Native',
+      'Optimizely A/B tests',
       'AWS',
       'GCP & BigQuery',
       'Kubernetes',
-      'Claude skills & MCP',
+      'Claude Code, MCP & Cursor',
     ],
   },
   experience: [
@@ -214,20 +217,33 @@ export const homepage: Homepage = {
       company: 'Guardio',
       period: '2026 – present',
       changes: [
-        { kind: 'Added', text: 'acquisition and retention features for the B2C Growth squad' },
+        {
+          kind: 'Added',
+          text: 'acquisition and retention features for the B2C Growth team, end to end',
+        },
         {
           kind: 'Improved',
-          text: 'shipping speed: several releases a day, with 5 to 10 AI agents',
+          text: 'shipping pace: 2 to 3 production-ready tasks a day, about 2 experiments a week',
         },
+        { kind: 'Added', text: 'React Native work with the Mobile team' },
       ],
     },
     {
       version: 'v5.0',
       isCurrent: false,
-      role: 'Frontend Developer',
+      role: 'Senior Front-End Developer',
       company: 'Truvid',
       period: '2024 – 2026',
-      changes: [{ kind: 'Added', text: 'front-end features for Truvid’s web products' }],
+      changes: [
+        {
+          kind: 'Added',
+          text: 'the Vertical Player, a video carousel and a rebrand redesign of the core video player',
+        },
+        {
+          kind: 'Improved',
+          text: 'player versions, with about 5–12% lift in internal experiments',
+        },
+      ],
     },
     {
       version: 'v4.0',
@@ -238,29 +254,44 @@ export const homepage: Homepage = {
       changes: [
         {
           kind: 'Added',
-          text: 'high-traffic marketing platforms, conversion funnels and A/B tests',
+          text: 'a Companies Directory on Lusha’s data via REST APIs, an ROI calculator and a sales script generator',
         },
-        { kind: 'Improved', text: 'core web pages, with modular React components' },
+        {
+          kind: 'Improved',
+          text: 'Lusha’s websites, with reusable React components and Optimizely A/B tests',
+        },
       ],
     },
     {
       version: 'v3.0',
       isCurrent: false,
-      role: 'Development Team Lead',
+      role: 'Full Stack Web Developer and Team Lead',
       company: 'Riskified',
-      period: '2019 – 2022',
+      period: '2018 – 2022',
       changes: [
-        { kind: 'Added', text: 'Riskified’s web platforms and integrations, built from scratch' },
-        { kind: 'Improved', text: 'code quality, leading and mentoring a developer' },
+        {
+          kind: 'Added',
+          text: 'riskified.com and the company’s other websites, as Marketing’s first developer',
+        },
+        {
+          kind: 'Improved',
+          text: 'the team: promoted to Team Lead, recruited and managed a developer',
+        },
       ],
     },
     {
       version: 'v2.0',
       isCurrent: false,
-      role: 'Full Stack Developer',
+      role: 'Full Stack Web Developer',
       company: 'Query Solutions',
-      period: '2017 – 2019',
-      changes: [{ kind: 'Added', text: 'full stack web development' }],
+      period: '2016 – 2017',
+      changes: [
+        {
+          kind: 'Added',
+          text: 'client WordPress sites from scratch, including WooCommerce stores',
+        },
+        { kind: 'Improved', text: 'client sites with custom WordPress plugins' },
+      ],
     },
     {
       version: 'v1.0',
@@ -402,40 +433,35 @@ export const resume: Resume = {
       company: 'Guardio',
       period: '2026 – present',
       impact:
-        'B2C Growth squad: acquisition and retention features, several production releases a day, built with a multi-agent AI workflow.',
+        'B2C Growth team: acquisition and retention features end to end with Product and Analytics, 2 to 3 production-ready tasks a day, about 2 experiments a week, and React Native work with the Mobile team.',
     },
     {
-      role: 'Frontend Developer',
+      role: 'Senior Front-End Developer',
       company: 'Truvid',
       period: '2024 – 2026',
-      impact: 'Front-end development for Truvid’s web products.',
+      impact:
+        'Led the core JavaScript video player: the Vertical Player, a video carousel and a rebrand redesign, with versions showing about 5–12% lift in internal experiments.',
     },
     {
       role: 'Full Stack Developer',
       company: 'Lusha',
       period: '2022 – 2024',
       impact:
-        'High-traffic marketing platforms, conversion funnels, third-party API syncs and A/B growth experiments; brought modular React components into the core web setup.',
+        'Built a PHP Companies Directory on Lusha’s data via REST APIs, pricing and traffic logic, an ROI calculator and a sales script generator; reusable React components and Optimizely A/B tests across Lusha’s websites.',
     },
     {
-      role: 'Development Team Lead',
+      role: 'Full Stack Web Developer and Team Lead',
       company: 'Riskified',
-      period: '2020 – 2022',
+      period: '2018 – 2022',
       impact:
-        'Led and mentored a developer, set code standards and reviews, and shipped user-facing web tools with cross-functional teams.',
+        'Owned riskified.com and the company’s other websites as Marketing’s first full-time developer; promoted to Team Lead, recruited and managed a developer, and built sites with US-based senior management.',
     },
     {
-      role: 'WordPress Developer',
-      company: 'Riskified',
-      period: '2019 – 2021',
-      impact:
-        'Owned and built Riskified’s web platforms and custom integrations from the ground up: architecture, performance and reliability.',
-    },
-    {
-      role: 'Full Stack Developer',
+      role: 'Full Stack Web Developer',
       company: 'Query Solutions',
-      period: '2017 – 2019',
-      impact: 'Full stack web development.',
+      period: '2016 – 2017',
+      impact:
+        'Built client WordPress sites from scratch, including WooCommerce stores, and custom plugins, in PHP, SQL, Node.js and JavaScript.',
     },
     {
       role: 'Full Stack Developer',
@@ -449,9 +475,14 @@ export const resume: Resume = {
       name: 'Omer OS',
       summary: 'this portfolio, a late-90s desktop in React 19, TypeScript, Vite and Tailwind CSS',
     },
+    {
+      name: 'MoveHQ',
+      summary:
+        'a move-management web app for a real family relocation, in Next.js, Zustand and Supabase on Vercel',
+    },
   ],
   skills:
-    'TypeScript · React · Next.js · Tailwind CSS · Node.js · Python · PHP · AWS · GCP · Kubernetes · BigQuery · Claude skills & MCP',
+    'TypeScript · JavaScript · React · Next.js · Node.js · Python · PHP · SQL · REST APIs · Supabase · Postgres · Git · Vercel · Tailwind CSS · Vite · Optimizely · React Native · Claude Code · MCP · Cursor',
   education: EDUCATION,
   pdfPath: '/resume.pdf',
 };
